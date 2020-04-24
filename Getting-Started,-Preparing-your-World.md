@@ -56,4 +56,37 @@ Get familiar with the controls of Godot:
 - If you dont know where you are, you can select an object in the Scene Tree and press with mouse inside the 3D View 'f'
 
 
+## Adding the Ground Image for orientating:
+Now we need our Track Concept, which we created [here](https://github.com/Jean28518/Libre-TrainSim/wiki/General-Track-Concept). Open your newly created world, select in the Scene Tab the top node 'World', then click on '+', and search for 'MeshInstance', then click on create. Deactivate the visibilty of the 'Grass' node in the scene tree. its the right icon, which looks like an eye.
+
+![Pic1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/CreateNewNodeInWorld.png)
+
+ You could give it a special name if you like by doubleclicking it. Make sure it is selected, and select your Inspector at the right screen.  Select '[empty]' under Mesh, and select 'New QuadMesh'.
+
+![Pic2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GroundAddingPlane.png)
+
+Now it will gonna be a bit complex:
+You need the meter/pixel ratio of your image. If you where using the osm image, you need to count the pixels of the scale bar in your generated png image. You can find the scale bar at the left bottom corner. I count them with gimp: Open the image with gimp, zoom to the left bottom corner, press 'shift m' and drag the tool along the scale bar. In my case I counted 97 Pixels. Above the scale bar there is standing 50m. So my meter/pixel ratio is 50/97.
+Also get the size in pixels of your ground.png file you can find it in gimp with 'alt enter'. In my case it is 9342 x 7041 Pixels.
+Now woe need to get the height and the width of our plane.
+In my case:
+- X = 9342 * 50/97 = 4815 (m)
+- Y = 7041 * 50/97 = 3629 (m)
+
+Now we have our plane size. That we apply to our plane in GoDot: 
+
+![Pic3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/MapPlaneSize.png)
+
+Press 'ctrl s' ;) Now under the plane settings you will find a material. Create a new Spatial Material, click it, and under albedo you will see a empty texture field. Drag and Drop the large .png image to this empty texture field. This could take some seconds.
+After that it will look like this:
+
+![Pic4](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/AfterAddingMapGround.png)
+
+Select the Mesh Instance again. In the Inspector further below you will find Transformation Settings. Set the Rotation Degrees to: x: -90 y: -90 z: 0
+Now you could Adjust the Transformation from the Plane your track will start near the origin of the world. Also make sure to set the y coordinate to something below 0:
+
+![Pic5](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/MapPlaneTransformation.png)
+
+Great. Now your world is prepared for building!
+
 Now you are ready for the next chapert: Dos and Don'ts
