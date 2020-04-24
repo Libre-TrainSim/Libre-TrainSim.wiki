@@ -3,7 +3,7 @@ At the following sites it is described, how tracks are builded in Libre TrainSim
 # Content:
 1. [General Track Concept](https://github.com/Jean28518/Libre-TrainSim/wiki/General-Track-Concept)
 2. [Getting Started, Preparing World](https://github.com/Jean28518/Libre-TrainSim/wiki/Getting-Started,-Preparing-your-World)
-3. Dos and Donts
+3. [Dos and Don'ts: General Information](https://github.com/Jean28518/Libre-TrainSim/wiki/Dos-and-Don'ts:-General-Information)
 4. Building Rails
 6. Testing your Track
 5. Train Stations
