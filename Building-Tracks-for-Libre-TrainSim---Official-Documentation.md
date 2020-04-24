@@ -1,0 +1,19 @@
+At the following sites it is described, how tracks are builded in Libre TrainSim. **It's highly recommended to read every article and to stick to the order of the articles**
+
+# Content:
+1. General Track Concept
+2. Getting Started
+3. Dos and Donts
+4. Building Rails
+6. Testing your Track
+5. Train Stations
+6. Adding Landscape Elements
+7. Importing and placing your own created content to the project
+8. Adding Signals/Train Stations/Speed Limits/Contact Points
+9. Basic World Settings
+10. Scenario Settings
+11. Train Settings
+12. Basics - Custom Scenario
+13. Exporting and Releasing Track
+
+*If you get stuck at any point in creating a track, please feel free to open an issue [here](https://github.com/Jean28518/Libre-TrainSim/issues/new) - together we will solve your problem ;)*
