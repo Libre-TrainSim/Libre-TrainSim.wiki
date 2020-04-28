@@ -4,3 +4,4 @@
     2.  [Getting Started, Preparing World](https://github.com/Jean28518/Libre-TrainSim/wiki/Getting-Started,-Preparing-your-World)
     3. [Dos and Don'ts: General Information](https://github.com/Jean28518/Libre-TrainSim/wiki/Dos-and-Don'ts:-General-Information)
     4. [Building Rails](https://github.com/Jean28518/Libre-TrainSim/wiki/Building-Rails)
+    5. [TestingYourTrack](https://github.com/Jean28518/Libre-TrainSim/wiki/Testing-your-Track)
