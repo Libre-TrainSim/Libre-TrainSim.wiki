@@ -108,9 +108,84 @@ You wont learn anything new in here, but its good to know.
 
 - In the End connect 5 and 6 via the rail connector. You can now delete some Rails, if you want.
 
-
 ![AdvancedSwitch3_3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch3_3.png)
+
+## Slope:
+You also are able to rise and fall rails. In the slope settings you can edit the slope of the rail at start and at end. Unlike other Train Simulators the slope is also calculated with circle functions, so the transition of an slope is very very soft. *(Except the slope change is very very low, then because of floats the slope isn't soft anymore. But you won't need it I guess)*
+
+![Slope1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/Slope1.png)
+
+Slope is also applied at parallel rails, and could be combined with tendency
+
+But that circle calculation of smooth slope brings problems with it: You cant control very good which height a rail reaches. *(Okay, theoretically we could, but for that you would need a big complex like the normal curves are handled in rails. with radius, rotation, length, angle, and much more. But that would be overpowered at this moment)* So let me show you an example, how you could control that at least a bit:
+
+Add an Rail with length of 50, and set the start slope to 0, the end slope to 7. Add a rail after it and set its length to 200. If you see, the End Hight of the Rail is now 15.74646. We want to come to almost exact 20 meters height, so I add another rail after it, and set its end slope to 0. Then I reduce the length until the end height of almost 20 meters is reached. Thats trial and error In my case its about length = 122. In the end our track will look like this (Just ignore the right one, I only added it for better orientation)
+
+![Slope2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/Slope2.png)
+
+**Attention**: It is not recommended to build any switches or better formulated: Only parallel rails are supporting simultaneous slope. Also the rail connector doesn't support slopes too at the moment. Theoretically it is all possible but that's gonna be very messy at the moment.
+
+## Tendency:
+If a train drives curves, then tracks are tended normally that the train could drive with higher speed.
+Libre TrainSim does support this almost simple. 
+
+### Simple Tendency:
+We have an start tend and an end tend value. Just define them how you want, you should get the expected results.
+For example define a track as length 200, angle 10, start tend 4 and end tend 4. Great: 
+
+![Tendency1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/Tendency1.png)
+
+Also different values are no problem, just try it out.
+
+### Advanced Tendency:
+You could define some more "tendency points" at one track. Lets assume you have the following track:
+
+![AdvancedTendency1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedTendency1.png)
+
+What could we do if we want to have tendency in our curve, but wont affect the straight rails? For that we can define some additional tendency points which can be defined at the tendency settings too. If almost one of these points position is -1 then they are deactivated. Lets define the tend points like in the image below shown:
+
+![AdvancedTendency2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedTendency2.png) 
+
+Why the start tend and end tend don't have any position, is obvious. Lets define tend 1 point. The curve is 100 m long, so lets set the tend point position to 20 (20 m). Thus tend 2 point position should be at 80.
+Lets set define the points such in the following image:
+
+![AdvancedTendency3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedTendency3.png) 
+
+And we have a wonderful result:
+
+![AdvancedTendency4](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedTendency4.png) 
+
+## Parallel Rails
+Maybe you used it already in building some switches. And maybe its complete easy for you how they work, but let me explain to you: If you create a parallel rail then this new rail is very special. It is attached to the "old" rail, and gets his all information from the "parent" rail. You just could adjust the parallel distance to it. That makes it very easy for building parallel tracks, and makes Libre TrainSim very powerful, but it also has it's special characteristics: 
+- If its "parent" rail is deleted, or even the name is changed, then the parallel rail becomes useless, because its "born" to be completely dependent to its parent rail.
+- Also the parallel status of this rail can't be changed. 
+- *(But in game it is for trains and all other modules a wholesome rail, but rather still depends internally to the parent rail)*
+
+## Rail Connector
+Probably you learned about it while creating some switches.
+But here are all important notes about it:
+
+**Which Rails could I connect?**
+- The rails shouldn't be disanced more than 1000m. 
+- The rails should have the same rotation at the relevant ends. 
+- The rails should have the same height
+- The relevant rails shouldn't have any slope at the specific ends
+
+**How to connect two rails**:
+![RailConnector1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/RailConnector1.png)
+1. Select the first rail
+2. Press in the rail connector at the fist rail `Select`
+3. Choose at the first rail `End` because, we want to connect here the red point (=End) of the rail.
+4. Choose the second rail
+5. Press in the rail connector at the second rail `Select`
+6. Choose at the second rail `Beginning` because, we want to connect here the green point (=Beginning) of the rail.
+7. Click Connect. Let the magic happen!
+
+![RailConnector2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/RailConnector2.png)
+
+Hint: The rails which where added are completely wholesome, and can be treated as normal rails.
+
 
 ---
 
-With this knowlege you now sould build every kind of switch. It is recommended not to start building a big central station at the beginning, but with the time you get a feeling for it, so later big train stations shouldn't be any problem anymore.
+Now - That's everything you need to know. If you have any other tips for building rails, or think, there is something missing in the documentation just open a github issue. If you get stuck or just need something more input, watch this video ### TO BE INSERTED ###. In this video almost a whole track was built. And explained how it where done.
