@@ -56,11 +56,11 @@ Now you should be able to build a one way line witch curves. But lets get to som
 - Determine where your switch should start. In my case it starts at an end point of a rail
 - I select the rail, and in the rail builder I select `After Rail` and `New Rail`. Now you should end up something like this:
 
-![BasicSwitch1]()
+![BasicSwitch1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/BasicSwitch1.png)
 
 - Now select the first Rail, and add a new Rail after it again, change the Radius or Angle, and update it.
 
-![BasicSwitch2]()
+![BasicSwitch2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/BasicSwitch2.png)
 
 *Congratulations! You builded your first switch!
 
@@ -68,48 +68,48 @@ Now you should be able to build a one way line witch curves. But lets get to som
 - Start with a simple rail, add a rail after it, and adjust the length of it. (It will later be the length of the whole curve) For Example: 150m.
 - After that add a rail to the newly created Rail again. You sould noe end up like this:
 
- ![AdvancedSwitch1_1]()
+ ![AdvancedSwitch1_1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch1_1.png)
 
 - Select the third rail (newest) and add a parallel Rail to it, set the distance for ecample to 4.5
 - Select the new one, end press at the Rail Connector under Second Rail `Select` and choose `Beginning`
 - Select the very first rail, end press at the Rail Connector under First Rail `Select` and choose `End`
 - In the end select `Connect`
 
- ![AdvancedSwitch1_2]()
+ ![AdvancedSwitch1_2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch1_2.png)
 
 - The result should look like this:
 
- ![AdvancedSwitch1_3]()
+ ![AdvancedSwitch1_3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch1_3.png)
 
 
 ### Advanced Switch (In a Curve):
 - Start with a simple Rail, add a Rail after it, and set that for example to Angle: 10, Length: 100, add another Rail After it, and add a parallel Rail Whith the distance of -4.5 to it. In the End it should look like this:
 
-![AdvancedSwitch2_1]()
+![AdvancedSwitch2_1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch2_1.png)
 
 - Select the first Rail, add a rail after it, set the new rails angle to the same as the other switch leg. In my case 10. And reduce the length as much as a straight line could be layed between the new leg and the other parallel rail. A bit trial and error. In my case length 45 looks good:
 
-![AdvancedSwitch2_2]()
+![AdvancedSwitch2_2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch2_2.png)
 
 - In the end just connect the both rails with the Rail Connector. (as in the switch above described) And we get a nice curvy switch. **Attention: The Rail connector only works, if the rotation at the start end at the end are the same!!** In our case the end rotation of the first rail is 10, and the beginning rotation of the second one is 10. So it works perfectly:
 
-![AdvancedSwitch2_3]()
+![AdvancedSwitch2_3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch2_3.png)
 
 ### Advances Switch: Cross
 You wont learn anything new in here, but its good to know.
 
 - Start with a simple Rail, add 3 rails with the same distance (example 50) after it, and in the end the "end" rail, which could be as long as you want. After it ad some parallel rails (example distance 4.5) as shown below:
 
-![AdvancedSwitch3_1]()
+![AdvancedSwitch3_1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch3_1.png)
 
 - Connect with the rail connector follwing rails: 1 and 2, 3 and 4.
 
-![AdvancedSwitch3_2]()
+![AdvancedSwitch3_2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch3_2.png)
 
 - In the End connect 5 and 6 via the rail connector. You can now delete some Rails, if you want.
 
 
-![AdvancedSwitch3_3]()
+![AdvancedSwitch3_3](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedSwitch3_3.png)
 
 ---
 
