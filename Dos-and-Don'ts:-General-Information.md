@@ -23,6 +23,7 @@ That article is very important. It describes, where to add your own data and scr
 - Also doing backups of your whole project is highly recommended. Just, if something gets wrong ;)
 - Only use assets, if you have the rights for it. Best look for assets, which are licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de). [OpenGameArt](https://opengameart.org/) is a nice site, where you find many assets licensed under CC0. (CC0 isn't required, but it makes a lot easier)
 - It is recommended to create your own assets. I recommend: [blender](https://www.blender.org/), [gimp](https://www.gimp.org/), [audacity](https://www.audacityteam.org/)
+- Grass Plane: The grass plane is just 10 km long. Don't worry about it. Ingame there will be an infinite grass plane. You wont have to add extra grass planes
 
 ## Don'ts:
 - For some objects you see in the Inspector some script variables. It is highly recommended to only change them, if it is written explicit about it in the documentation. These variables could be deprecated or just change something unpredictable.
