@@ -25,7 +25,7 @@ Make sure the `Buildings` Node is selected, and press `Ctrl a` or the plus at th
 
 ![1]()
 
-*Make sure, that these lights will be direct childs of the `Buildings` Node. Currently there comes no automatism with it, which looks after it. 
+*Make sure, that these lights will be direct childs of the `Buildings` Node. Currently there comes no automatism with it, which looks after it.*
 
 ## Materials:
 There are many Materials in the `Basics` folder. Try to reuse them as much as you can -> better performance ;). If you want to modify/add another material, you should create your own material and save it to your "author folder". For more information look [here](https://docs.godotengine.org/en/stable/tutorials/3d/spatial_material.html).
