@@ -23,7 +23,7 @@ Lighting is a big problem in GoDot/Libre TrainSim. Because of the engine at time
 **How to add lights:**
 Make sure the `Buildings` Node is selected, and press `Ctrl a` or the plus at the top of the item list. Then Search for "light". OmniLights are very recommended. Spotlights are okay too, but in the most cases you wont need them. 
 
-![1]()
+![1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/ImportingSelfMadeObjects/1.png)
 
 *Make sure, that these lights will be direct childs of the `Buildings` Node. Currently there comes no automatism with it, which looks after it.*
 
