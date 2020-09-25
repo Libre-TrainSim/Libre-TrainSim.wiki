@@ -16,4 +16,4 @@ At the following sites it is described, how tracks are builded in Libre TrainSim
 13. Basics - Custom Scenario
 14. Exporting and Releasing Track
 
-*If you get stuck at any point in creating a track, please feel free to open an issue [here](https://github.com/Jean28518/Libre-TrainSim/issues/new) - together we will solve your problem ;)*
+*If you get stuck at any point in creating a track, or have questions, please feel free to open an issue [here](https://github.com/Jean28518/Libre-TrainSim/issues/new) - together we will solve your problem ;)*
