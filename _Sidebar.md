@@ -10,3 +10,4 @@
     8. [Adding Landscape Elements](https://github.com/Jean28518/Libre-TrainSim/wiki/Adding-Landscape-Elements)
     9. [Importing selfmade objects content to Libre TrainSim](https://github.com/Jean28518/Libre-TrainSim/wiki/Importing-selfmade-objects-content-to-Libre-TrainSim)
     10. [Basic World Configuration](https://github.com/Jean28518/Libre-TrainSim/wiki/Basic-World-Configuration)
+    11. [Scenario Settings](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings)
