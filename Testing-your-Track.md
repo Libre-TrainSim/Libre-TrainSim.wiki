@@ -6,7 +6,7 @@ If you built some track, you definitively want to test your track out. We will d
 
 In this case the Filename has to be set to "DocumentationTutorial/DocumentationTutorial"![2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/TestingTrack/2.png)
 
-2. Set the debug mode to true (see upper screenshot)
+2. Set the debug mode to true (see upper screenshot). If this mode is enabled, the train will drive very very fast. That's perfect for testing.
 
 3. Select `Configuration` next to the RailBuilder Tab (Maybe you have to use white arrows at the end of the tab list)
 
