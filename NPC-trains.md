@@ -1,6 +1,6 @@
 NPC trains are configured per scenario. Make sure to read [this article](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings) before adding any NPC train.
 
-**The npc trains are defined for driving at the track! This should not used, if the train has only to stand somewhere the whole time.
+**The npc trains are defined only for driving at the track! This should not used, if the train has only to stand somewhere the whole time.**
 
 ## Adding new NPC train
 For that define a name for the NPC train, and click on 'New'. 
@@ -23,10 +23,9 @@ I want a train which drives in to a station, will halt, open the doors, departs,
 4. Then I define the Despawn Rail
 5. Now I define the timetable of the train. I want only to halt at Röthenbach2 for some time until 10:59:55, and want to drive him further on. The Arrival Time at npc trains could be ignored, if you want.
 6. *I click on 'Save Train'*
-7. Now I configure the signals, over which the train will drive.
+7. Now I configure the signals, over which the train will drive. (With pressing 'Load Signal Data form current Scenario' before and pressing 'Save current Signal Data to scenario'
 8. Test it out!
 
-##TODO Grafiken fehlen
 
 
 
