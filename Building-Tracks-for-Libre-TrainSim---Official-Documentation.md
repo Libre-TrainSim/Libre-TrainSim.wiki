@@ -12,7 +12,7 @@ At the following sites it is described, how tracks are builded in Libre TrainSim
 9. [Importing selfmade objects content to Libre TrainSim](https://github.com/Jean28518/Libre-TrainSim/wiki/Importing-selfmade-objects-content-to-Libre-TrainSim)
 10. [Basic World Configuration](https://github.com/Jean28518/Libre-TrainSim/wiki/Basic-World-Configuration)
 11. [Scenario Settings](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings)
-12. NPC Trains
+12. [NPC Trains](https://github.com/Jean28518/Libre-TrainSim/wiki/NPC-trains)
 13. Basics - Custom Scenario
 14. Exporting and Releasing Track
 
