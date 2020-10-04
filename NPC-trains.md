@@ -6,6 +6,8 @@ NPC trains are configured per scenario. Make sure to read [this article](https:/
 For that define a name for the NPC train, and click on 'New'. 
 But you could also click on 'Duplicate' if you want, so you may not add a whole timetable or route. 
 
+![1](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/NPCTrains/1.png)
+
 ## Settings
 If you see, the settings are very similar to the settings of the player train.
 The Train drives as a player would drive it. With stations, signals, timetable, and so on.
@@ -16,13 +18,19 @@ The train will spawn at his start rail with the defined parameters as *Direction
 - **Despawn Rail**: If you want, that the npc train despawns, at a specific point, just insert here the name of the given rail. As the train touches this 'Despawn Rail', it will be removed from the world. Make sure, that the train reaches the Despawn Rail via the Route. 
 
 ## Example:
-I want a train which drives in to a station, will halt, open the doors, departs, and despawns at a rail.
+
+![2](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/NPCTrains/2.png)
+
+I want a train which drives in to a station, will halt, open the doors, departs, and despawns at a rail (green line in figure above).
 1. First I create a new train, and define the route. 
 2. Second I define the Start Position with Direction, and in my case the doors at the beginning are closed.
 3. Then I define the Spawn time. The player will halt at 10:59, and wait for a minute at the opposite rail. So I define as Spawn Time. 10:58:40 pm
 4. Then I define the Despawn Rail
 5. Now I define the timetable of the train. I want only to halt at Röthenbach2 for some time until 10:59:55, and want to drive him further on. The Arrival Time at npc trains could be ignored, if you want.
 6. *I click on 'Save Train'*
+
+![3](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/NPCTrains/3.png)
+
 7. Now I configure the signals, over which the train will drive. (With pressing 'Load Signal Data form current Scenario' before and pressing 'Save current Signal Data to scenario'
 8. Test it out!
 
