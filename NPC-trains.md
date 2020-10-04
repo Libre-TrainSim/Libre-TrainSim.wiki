@@ -24,15 +24,15 @@ The train will spawn at his start rail with the defined parameters as *Direction
 I want a train which drives in to a station, will halt, open the doors, departs, and despawns at a rail (green line in figure above).
 1. First I create a new train, and define the route. 
 2. Second I define the Start Position with Direction, and in my case the doors at the beginning are closed.
-3. Then I define the Spawn time. The player will halt at 10:59, and wait for a minute at the opposite rail. So I define as Spawn Time. 10:58:40 pm
-4. Then I define the Despawn Rail
-5. Now I define the timetable of the train. I want only to halt at Röthenbach2 for some time until 10:59:55, and want to drive him further on. The Arrival Time at npc trains could be ignored, if you want.
-6. *I click on 'Save Train'*
+3. Then I define the Spawn time. The player will halt at 11:00:40, and depart at 11:01:00 at the opposite rail. So I define as Spawn Time. 10:59:15 pm
+4. Then I define the Despawn Rail (Where the green X is)
+5. Now I define the timetable of the train. I want only to halt at Röthenbach2 for some time until 11:00:30, and want to drive him further on. The Arrival Time at npc trains could be ignored.
+6. **I click on 'Save Train'**
 
 ![3](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/NPCTrains/3.png)
 
-7. Now I configure the signals, over which the train will drive. (With pressing 'Load Signal Data form current Scenario' before and pressing 'Save current Signal Data to scenario'
-8. Test it out!
+7. Now I configure the signals, over which the train will drive. (With pressing 'Load Signal Data form current Scenario' before and pressing 'Save current Signal Data to scenario' after.
+8. Test it out! If there are any problems, you can fly around in the scene by pressing 0 Ingame.
 
 
 
