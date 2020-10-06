@@ -12,3 +12,4 @@
     10. [Basic World Configuration](https://github.com/Jean28518/Libre-TrainSim/wiki/Basic-World-Configuration)
     11. [Scenario Settings](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings)
     12. [NPC Trains](https://github.com/Jean28518/Libre-TrainSim/wiki/NPC-trains)
+    13: [Custom Scripts](https://github.com/Jean28518/Libre-TrainSim/wiki/Custom-Scripts)
