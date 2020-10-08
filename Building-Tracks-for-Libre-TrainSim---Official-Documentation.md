@@ -14,6 +14,6 @@ At the following sites it is described, how tracks are builded in Libre TrainSim
 11. [Scenario Settings](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings)
 12. [NPC Trains](https://github.com/Jean28518/Libre-TrainSim/wiki/NPC-trains)
 13. [Custom Scripts](https://github.com/Jean28518/Libre-TrainSim/wiki/Custom-Scripts)
-14. Exporting and Releasing Track
+14. [Exporting and Publishing Content](https://github.com/Jean28518/Libre-TrainSim/wiki/Exporting-and-Publishing-Content)
 
 *If you get stuck at any point in creating a track, or have questions, please feel free to open an issue [here](https://github.com/Jean28518/Libre-TrainSim/issues/new) - together we will solve your problem ;)*
