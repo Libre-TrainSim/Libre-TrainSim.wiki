@@ -13,3 +13,4 @@
     11. [Scenario Settings](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings)
     12. [NPC Trains](https://github.com/Jean28518/Libre-TrainSim/wiki/NPC-trains)
     13. [Custom Scripts](https://github.com/Jean28518/Libre-TrainSim/wiki/Custom-Scripts)
+    14. [Exporting and Publishing Content](https://github.com/Jean28518/Libre-TrainSim/wiki/Exporting-and-Publishing-Content)
