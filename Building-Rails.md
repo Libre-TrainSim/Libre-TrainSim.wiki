@@ -5,11 +5,11 @@ Lets assume, you don't have any Track at first. You can add a Track by drag and 
 
 ![CorrectSceneTree](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/CorrectSceneTree.png)
 
-After that you will see in the Inspector many Variables with them the rail is configured. *You shouldn't change these Script Variables, we will have our own editor for that.* Head over to the Transform Settings of your new Rail. Libre TrainSim just uses the translation and the y Rotation. *Dont rotate your rail over the x or z axis, also never scale it, Libre TrainSim is ignoring them.* Now apply the transform of your first rail, like you want it, or just set the translation and rotation to 0. *It is recommended to set the translation.y to 0. at the beginning* Here you can see which variables you are allowed to change:
+After that you will see in the Inspector many Variables with them the rail is configured. *You shouldn't change these Script Variables, we will have our own editor for that.* Head over to the Transform Settings of your new Rail. Libre TrainSim just uses the translation and the y Rotation. *Dont rotate your rail over the x or z axis, also never scale it, Libre TrainSim is ignoring them.* Before changing any of these values, you have to activate Manual Moving in the RailBuilder tab, or at the train variables. Now apply the transform of your first rail, like you want it, or just set the translation and rotation to 0. *At the beginning it's recommended to set the translation.y to 0. * Here you can see which transform variables you are allowed to change:
 
 ![WhichTranslationVariablesCanIUse](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/WhichTranslationCouldIChange.png)
 
-Congratiolations to your first Rail! From now on we will only use the Libre TrainSim RailBuilder to build further Rails. You Can find him at the right top Corner of GoDot, maybe you have to click on the white arrows to select the RailBuilder:
+Congratulations to your first Rail! From now on we will only use the Libre TrainSim RailBuilder to build further Rails. You Can find him at the right top Corner of GoDot, maybe you have to click on the white arrows to select the RailBuilder:
 
 ![WhereToFindRailBuilder](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/WhereToFindRailBuilder.png)
 
@@ -37,9 +37,13 @@ If you don't know which Mode is the best, I personally recommend 'Length - Radiu
 8. To save and apply the Rail Configuration you have to press 'Update' **But for that there is no undo function!**
 9. Here is the rail connector. For more information look further down of this documentation. Just ignore this for now
 
+![1](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/BuildingRails/1.png)
+
+Also the function 'Manual Moving in Editor' exists. If activated, you can move the rail in the editor via the gizmos. So when deactivated you can't move the rail accidentally.
+
 ## Basics in Rail Building:
-- ![SimpleRail](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/SimpleRail.png) Every Rail has a start and an end point. The green one is the start point, the red one the end point. 
-- You can select a rail by clicking on the start or end point of a rail. For now I did't found any good way to hide the gizmo of GoDot, so sometimes it is a bit annoying selecting another rail. Keep attention, that you dont accidentely  move or rotate the rail. If this happens simply press `ctrl z`. Make sure you have the "Select Mode" enabled (Hotkey: "Q") Sometimes it changes if you press e, r or t.
+- Every Rail has a start and an end point. The green one is the start point, the red one the end point. ![SimpleRail](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/SimpleRail.png)
+- You can select a rail by clicking on the start or end point of a rail. For now I did't found any good way to hide the gizmo of GoDot, so sometimes it is a bit annoying selecting another rail. Make sure you have the "Select Mode" enabled (Hotkey: "Q") Sometimes it changes if you press e, r or t.
 - The path finding for trains later goes over position searching. Also it will compare the rotations of the Rail. But both detections are having some tolerance, so a track which isn't to 100% perfect connected to a rail is also detected as connected. Here are some examples:
     - ![WellConnected](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/WellConnected.png) These Rails are well connected, the train will drive perfectly over it.
     - ![NotWellConnectedButTrainWillDetectIt]() These Rails are very messy connected, but the train should drive over it as well
@@ -184,7 +188,6 @@ But here are all important notes about it:
 ![RailConnector2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/RailConnector2.png)
 
 Hint: The rails which where added are completely wholesome, and can be treated as normal rails.
-
 
 ---
 
