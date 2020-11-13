@@ -14,3 +14,4 @@
     12. [NPC Trains](https://github.com/Jean28518/Libre-TrainSim/wiki/NPC-trains)
     13. [Custom Scripts](https://github.com/Jean28518/Libre-TrainSim/wiki/Custom-Scripts)
     14. [Exporting and Publishing Content](https://github.com/Jean28518/Libre-TrainSim/wiki/Exporting-and-Publishing-Content)
+* [Learn how to create your own train (Advanced)](https://github.com/Jean28518/Libre-TrainSim/wiki/Creating-Trains)
