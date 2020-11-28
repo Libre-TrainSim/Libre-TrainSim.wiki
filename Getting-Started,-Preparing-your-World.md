@@ -1,4 +1,4 @@
-## Perquisites:
+## Prequisites:
 * Powerful PC/Laptop recommended
 * Minimum Screen Size: 1920*1080
 * Mouse highly recommended
@@ -90,3 +90,7 @@ Now you could Adjust the Transformation from the Plane your track will start nea
 Great. Now your world is prepared for building!
 
 Now you are ready for the next chapert: Dos and Don'ts
+
+***
+
+## YouTube-Video: [Click Here](https://youtu.be/HouxburdgH4)
