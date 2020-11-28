@@ -6,7 +6,7 @@
     4. [Building Rails](https://github.com/Jean28518/Libre-TrainSim/wiki/Building-Rails)
     5. [Testing Your Track](https://github.com/Jean28518/Libre-TrainSim/wiki/Testing-your-Track)
     6. [Train Stations](https://github.com/Jean28518/Libre-TrainSim/wiki/Train-Stations)
-    7. [Adding Signals Train Stations Speed Limits Contact Points](https://github.com/Jean28518/Libre-TrainSim/wiki/Adding-Signals-Train-Stations-Speed-Limits-Contact-Points)
+    7. [Signals, Train Stations, Speed Limits, and Contact Points](https://github.com/Jean28518/Libre-TrainSim/wiki/Signals,-Train-Stations,-Speed-Limits,-and-Contact-Points)
     8. [Adding Landscape Elements](https://github.com/Jean28518/Libre-TrainSim/wiki/Adding-Landscape-Elements)
     9. [Importing selfmade objects content to Libre TrainSim](https://github.com/Jean28518/Libre-TrainSim/wiki/Importing-selfmade-objects-content-to-Libre-TrainSim)
     10. [Basic World Configuration](https://github.com/Jean28518/Libre-TrainSim/wiki/Basic-World-Configuration)
