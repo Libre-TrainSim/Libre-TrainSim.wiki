@@ -81,3 +81,7 @@ If your train does not hold at a station, you wanted:
 - Is the Node Name written in the Time table correctly?
 - Is the Train Station placed in the correct direction?  (Check Forward Property at the Train Station Node)
 - Is the halt type correctly set in the timetable?
+
+***
+
+### YouTube Video: [Click here](https://youtu.be/XtTtSvLJ9HY)
