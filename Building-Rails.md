@@ -1,4 +1,4 @@
-## Getting started.
+## Getting started
 Lets assume, you don't have any Track at first. You can add a Track by drag and drop the file located under `res://addons/Libre_Train_Sim_Editor/Data/Modules/Rail.tscn` into the world (from the FileSystem Tab in the bottom left corner). 
 
 **Please make sure that all rails in the World are a direct child /attached to the `Rails` node in the scene. Otherwise they wont work properly.** *(To do that drag and drop the newly added Rail to the `Rails` node in the scene tree)*
@@ -192,3 +192,7 @@ Hint: The rails which where added are completely wholesome, and can be treated a
 ---
 
 Now - That's everything you need to know. If you have any other tips for building rails, or think, there is something missing in the documentation just open a github issue. If you get stuck or just need something more input, watch this video ### TO BE INSERTED ###. In this video almost a whole track was built. And explained how it where done.
+
+***
+
+## YouTube Video: [Click Here](https://youtu.be/p0ycRpTUvfM)
