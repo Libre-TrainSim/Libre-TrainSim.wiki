@@ -50,6 +50,8 @@ Also you can define a speed limit in km/h which should be applied, if the train 
 - Orange: Train can pass, next signal shows red. (Status 1)
 - Red: Train should not pass. (Status 0)
 
+**Block Signal**: If this mode is active, then the signal works 'automaticly'. At default the signal is green. It turns red, when a train drives over, and will turn green again, if the train drives over the signal behind it. (The signal behind it don't have to be a Block Signal necessarily. When a train despawns, the signal will recognize it also). *The only point: THe Block Signal don't recognize, when a train spawns behind it. It only turns red, when a train drives over it.*
+
 ## Contact Points:
 What does a Contact Point? If a (optional: specific) train drives over it, the contact point activates (optional: after some seconds) a signal, end set it to a defined status and speed. With that feature complex Signal Processes are possible. 
 
