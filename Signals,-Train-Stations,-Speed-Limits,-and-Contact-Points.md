@@ -81,3 +81,5 @@ First of all: At the moment it is not easy/possible to change the signals look o
 
 That's even simler than the normal Speed Limit. It just announce the player, which speed limit is the next one. *(Normally just set, if the next speed limit is lower than the current one)*.
 It doesn't set itself automatically, or has any effect to the trains.
+
+### YouTube Video: [Click here](https://youtu.be/OMS1oaVrfwA)
