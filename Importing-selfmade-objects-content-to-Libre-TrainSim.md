@@ -1,3 +1,5 @@
+See YouTube-Video: 
+
 First of all: Which types of own content is currently supported?
 - Any type of landscape object without animations, without lighs
 - Trains (head to "Trains" Article)
@@ -40,4 +42,4 @@ Please add a `LICENSE` file to your author folder. Recommended Licenses for your
 
 If you want to allow that anyone can do anything with your content, then [CC0](https://creativecommons.org/share-your-work/public-domain/cc0/) is the right license for you. For example the `Basics` folder has this license.
 
-
+### YouTube-Video: [Click Here](https://youtu.be/qZrul1Gagv8)
