@@ -1,5 +1,3 @@
-## WARNING: This Documentation is only for version 0.7 and above
-
 At the following sites it is described, how tracks are builded in Libre TrainSim. **It's highly recommended to read every article and to stick to the order of the articles**
 
 # Content:
