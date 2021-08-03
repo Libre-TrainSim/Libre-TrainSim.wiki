@@ -17,3 +17,4 @@
     14. [Exporting and Publishing Content](https://github.com/Jean28518/Libre-TrainSim/wiki/Exporting-and-Publishing-Content)
 * [Learn how to create your own train (Advanced)](https://github.com/Jean28518/Libre-TrainSim/wiki/Creating-Trains)
 * [Developer Documentation](https://github.com/Jean28518/Libre-TrainSim/wiki/Developer-Documentation)
+    1. [Add new Persons to Libre Trainsim](https://github.com/Jean28518/Libre-TrainSim/wiki/Add-new-Persons-to-Libre-Trainsim)
