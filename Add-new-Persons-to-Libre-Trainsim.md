@@ -20,6 +20,7 @@ Written for: Version 0.8
     - If everything is fine, rename the RootNode of the Person to 'VisualInstance', and save it as .tscn file.
     - Head over to world.gd and search for 'personVisualInstancesPathes'
     - Insert here the path of your saved .tscn file.
+    - Edit the new added .material files, and set the roughness higher. There seems to be a shineness bug in the import process.
     - From now your added person should work fine!
     
 
