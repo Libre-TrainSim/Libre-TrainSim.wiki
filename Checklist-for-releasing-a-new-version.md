@@ -15,6 +15,7 @@
 - Test the exports
 - Bundle .zip archives
 - Update feedback form
+- Update website download
 - Create release post
 - Update itch.io page
 - (Make video about new version)
