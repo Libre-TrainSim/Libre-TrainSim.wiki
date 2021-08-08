@@ -2,7 +2,12 @@
 - Testing - Are all tracks working correctly?
 - Check default settings
 - Update screenshots, logo, etc.
+- Delete line "language=..." in jSaveManager.save
 - Create binary exports (without debug functionality)
+    - Linux 64
+    - Linux 32
+    - Windows
+    - MacOS
 - Export tracks in to .pck
 - Export trains in to .pck
 - Testing exports
