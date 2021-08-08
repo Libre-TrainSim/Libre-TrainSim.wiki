@@ -1,0 +1,14 @@
+- Update all tracks to new version
+- Testing - Are all tracks working correctly?
+- Check default settings
+- Update screenshots, logo, etc.
+- Create binary exports (without debug functionality)
+- Export tracks in to .pck
+- Export trains in to .pck
+- Testing exports
+- Bundle .zip archives
+- Update feedback form
+- Create release post
+- Update itch.io page
+- (Make video about new version)
+- Update Editor Documentation!!
