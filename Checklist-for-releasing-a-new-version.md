@@ -2,15 +2,17 @@
 - Testing - Are all tracks working correctly?
 - Check default settings
 - Update screenshots, logo, etc.
-- Delete line "language=..." in jSaveManager.save
-- Create binary exports (without debug functionality)
+- Delete line "language=...", "open_times...", "feedback_pressed..."  in jSaveManager.save
+- Commit changes to repository
+- Clone the repository to a fresh new folder, open it up in Godot.
+- Create binary exports (without debug functionality) with tutorial track and a train in the main package.
     - Linux 64
     - Linux 32
     - Windows
     - MacOS
-- Export tracks in to .pck
-- Export trains in to .pck
-- Testing exports
+- Export other tracks to .pck files
+- Export other trains to .pck files
+- Test the exports
 - Bundle .zip archives
 - Update feedback form
 - Create release post
