@@ -34,7 +34,7 @@ If you built some track, you definitively want to test your track out. We will d
 
 ![6](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/TestingTrack/6.png)
 
-12. Have fun at testing! (Only select Easy Mode at trains). You can now drive with them very very fast.
+12. By pressing `Ctrl` + `Y` you can toggle debug mode. with it you can drive very fast. Have fun at testing!
 
 ***
 
