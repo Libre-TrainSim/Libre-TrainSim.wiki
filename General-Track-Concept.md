@@ -3,21 +3,20 @@ Okay, I think, you know what type of track you want to create under Libre TrainS
 ### What is technical possible with Libre TrainSim:
 - Metro / Underground Tracks (which are underground all the time)
 - Suburban/Urban Tacks (detailed Cities are possible)
-- "Simple" Tracks up to 50 km 
+- "Simple" Tracks up to 100 km (at a guess, could be also more..)
 - Tramways (Not tested, but it would work)
 - Any kind of Freight Routes 
 - (Hyperloop, Mono Rails, Maglev Tracks are possible too. Only at high speed the autopilot could have some problems)
 
 ### What is not technical possible with Libre TrainSim (at the moment):
-- Tracks with length above 50 km could take very long loading time, and editing the track wouldn't be much fun (If you are ingame, it should be possbile - That feature will be added in the future)
 - Editing the elevation profile of the landscape is not possible at time. (If you want to make a mountainous Terrain you have to model it at your own and add it to the track. With some tricks it is very handy though. But prepare yourself to some challanges to this point)
-- Tracks with underground rails, which have an End and will become aboveground (Is at this time a bit messy (at the next release, it is planned to be fixed properly)
+- Tracks with underground rails, which have an End and will become aboveground (Is at this time a bit messy)
 
 ## Conception of your Track:
 It is highly recommended, that you make yourself a plan how you build your track. 
-We will add a png file to our floor of our track for orientating where to build tracks later.
+We will add a .png file to our floor of our track for orientating where to build tracks later.
 
-### Ficitive Track:
+### Fictive Track:
 You could make your plan in a graphical Program like Inkscape, or even on a paper. Important is: In the end you will have a .png/jpeg File, which, we could add later to our track.
 
 ### Track with real model (get high resolution OSM Image):
