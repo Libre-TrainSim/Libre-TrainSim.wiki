@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 Lets build a train station. You already should have builded your rails. This is, how we gonna start:
 
 ![1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/TrainStations/1.png)
@@ -37,7 +39,7 @@ If you accidently added more Materials than in this case 3, just leave them empt
 Now add platforms on the other train stations too. To copy a TrackObject just select `Copy` under the list, select another rail, and select `Paste`. (Of course you can later change the platforms, and detail your platforms better.
 
 ## Adding Train Station Logic:
-Now we need to say to Libre TrainSim where a Train Station is. For that navigate in the `FileSystem` tab at the left bottom corner to `res://addons/Libre_Train_Sim_Editor/Data/Modules/`. Select the rail, where you want to assign the train station. Now drag and drop `Station.tscn` to the 3D View. 
+Now we need to say to Libre TrainSim where a Train Station is. For that navigate in the `FileSystem` tab at the left bottom corner to `res://addons/Libre_Train_Sim_Editor/Data/Modules/`. *(You can also search for `Station` in the FileSystem, that's faster.)* Select the rail, where you want to assign the train station. Now drag and drop `Station.tscn` to the 3D View. 
 
 ![8](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/TrainStations/8.png)
 
