@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 ## Basics
 Why are signals, train stations, speed limits, and contact points handled in one article? Because technically they are very similar, and work all same. 
 
@@ -12,12 +14,13 @@ So what similarities do they all have together?
 - At first select the rail, on which you want to add the signal point.
 - Open in the the FileSystem at the bottom left corner the following path: `res://addons/Libre_Train_Sim_Editor/Data/Modules` Here you see all basic Modules of which Libre TrainSim exists without the Train ;). From here you can drag and drop a module to the 3d view. These signal points you could add:
     - ContactPoint.tscn
-    - Signal.tscn
     - SpeedLimit.tscn
     - Station.tscn
     - WarnSpeedLimit.tscn
 
-![1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/Signals/1.png)
+Because Signals are modular and can have different looks, you find the default scenario in `res://Resources/Basic/Signals/Default.tscn`. Just drag and drop this one into the scene as described.
+
+![1](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/0bdcbe6b4bc0e6f3ee41ab5f1c2426786952a36e/Documentation/Images/Signals/add_signal.png)
 
 - Select the signal in the 3D View, and then you could define in the Inspector the rail position and the direction.
 
@@ -30,7 +33,7 @@ So what similarities do they all have together?
 Great! You now know the basics about signals points. 
 
 ## 'Normal Signals':
-First of all: At the moment it is not easy/possible to change the signals look or model. That will be implemented for version 0.8.
+As already written, since version 0.8 you can create your own signals and drag and drop it into your scene. For that there will be an extra article.
 
 ![4](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/Signals/4.png)
 
