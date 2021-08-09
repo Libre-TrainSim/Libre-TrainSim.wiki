@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 It is also possible to add some custom code, like used at tutorials. It is a bit hacky, but the concept is very simple. This can be very powerful.
 
 For that you need some basics in GDScript, what you will unterstand in 5 minutes, if you have a bit programming experience, it's similar to python. Read [this article](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html) for that.
@@ -47,6 +49,8 @@ This code you will find at almost every component of modules from Libre TrainSim
 - The player node is simply the player. It's the train, which the player drives. It drives over rails, handles the ingame HUD, messages, and stores much information like the timetable, speed, doors, ... You can find the player script for looking after variables under `res://addons/Libre_Train_Sim_Editor/Data/Scripts/Player.gd`. Only the first 100 lines should be interesting to you. 
 
 **BUT IT IS HIGHLY RECOMMENDED TO NOT CHANGE ANY OF THESE VARIABLES VIA SCRIPT, IF YOU DON'T NEED TO!** The game couldn't work correctly after it. 
+
+- Some functions from [jTools](https://github.com/Jean28518/Godot-jTools) could be useful too. jTools is already integrated to Libre TrainSim. jAudioManager and jEssentials could be interesting for custom scripts.
 
 ### Stuff for specific scenarios
 ```
