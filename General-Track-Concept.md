@@ -1,3 +1,4 @@
+Updated for: v0.8
 ## What type of track do I want to do?
 Okay, I think, you know what type of track you want to create under Libre TrainSim. - But lets see, if the Simulator could handle your track in the future. If you are making your first track in Libre TrainSim, its recommended that you start with a small track (Up to 5 km). After that you are able to expand your track anyway.
 ### What is technical possible with Libre TrainSim:
