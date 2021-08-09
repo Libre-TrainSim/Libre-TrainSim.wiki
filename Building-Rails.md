@@ -1,7 +1,9 @@
+Updated for: v0.8
+
 ## Getting started
 Lets assume, you don't have any Track at first. You can add a Track by drag and drop the file located under `res://addons/Libre_Train_Sim_Editor/Data/Modules/Rail.tscn` into the world (from the FileSystem Tab in the bottom left corner). 
 
-**Please make sure that all rails in the World are a direct child /attached to the `Rails` node in the scene. Otherwise they wont work properly.** *(To do that drag and drop the newly added Rail to the `Rails` node in the scene tree)*
+**Please make sure that all rails in the World are a direct child/attached to the `Rails` node in the scene. Otherwise they wont work properly.** *(To do that drag and drop the newly added Rail to the `Rails` node in the scene tree)*
 
 ![CorrectSceneTree](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/CorrectSceneTree.png)
 
@@ -17,13 +19,13 @@ Lets see which sections the RailBuilder has:
 
 ![SectionsOfRailBuilder](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/SectionsOfRailBuilder.png)
 
-1. Here you can rename the Rail, and delete it, if you want. But this function is not different as doing this in the normal scene tree.
+1. Here you can rename the Rail, and delete it, if you want. 
 2. Here you can add a new Rail. There are Three Modes:
     - *After Rail*: You simply add a new Rail after your current selected Rail. 
     - *Parallel To*: Adding a Rail, which is parallel to the selected one. For more information look further down of this documentation.
     - *Before Rail*: As 'After Rail' But you add this Rail at the green dot of your Track, the Beginning.
 3. That are some only read variables. They show the world rotation of the rail, and the world height. Later this will be important for us
-4. Here you can define the Rail Type of a Rail. *Currently this Function isn't well implemented* It is recommended to not change this value.
+4. Here you can define the Rail Type of a Rail. Just insert the path of the railtype.tscn in it. Example: `res://Resources/Basic/RailTypes/Road.tscn`
 5. Here you can define how much curved the Rail is and how long it is. There are three modes which all have two of these variables:
     - *Length*: You can define how long the rail is (Maximum is 1000) (It is measured in meters)
     - *Radius*: Here you can define how sharp the curve of the track is (Radius of the imagined Rail Circle) (It is measured in meters). 
