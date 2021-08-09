@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 So if your complete track is finished, let's export it!
 
 ## Exporting Track
@@ -18,13 +20,14 @@ Give it an appropriate name.
 
 Now define in the tab 'Resources':
 - Export Mode: 'Export selected resources and dependencies'
-    - Select in the window below `/Worlds/YourTrackName/YourTrackName.tscn`
-    - If you made a screenshot of your track, select it too
-- Now you should define some non-resource files/folders: `Worlds/YourTrackName/YourTrackName.cfg, Worlds/YourTrackName/YourTrackName-scenarios.cfg` 
+    - Select in the window below `/Worlds/YourTrackName`
+    - Select `Resources/YourTrackName`
+    - ...
+- Now you should define some non-resource files/folders: `Worlds/YourTrackName/YourTrackName.save, Worlds/YourTrackName/YourTrackName-scenarios.cfg`   *(Filenames changed since version 0.8!)*
 
 In the end it should look like this:
 
-![4](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/ExportingAndReleasingTrack/4.png)
+![4](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/60cb45d17c7ded28484fb67c965f330dd35faf35/Documentation/Images/ExportingAndReleasingTrack/track_export_presets.png)
 
 Now click on `Export PCK/Zip` at the bottom of the window, select any folder (for example your own Downloads folder), and name it YourTrackName.pck.
 
@@ -67,5 +70,5 @@ So in the end you should have these files:
 
 ![7](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/ExportingAndReleasingTrack/7.png)
 
-Pack them to a zip-file, and upload them here: # Link to be inserted #
+Pack them to a zip-file, and upload them here: https://docs.google.com/forms/d/e/1FAIpQLSfWEB3gWOnqp9AoOlpxoZ2IdnbpTCr35xgMQSVgl9KEC0tiHw/viewform?usp=sf_link
 
