@@ -161,6 +161,10 @@ And we have a wonderful result:
 
 ![AdvancedTendency4](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BuildingRails/AdvancedTendency4.png) 
 
+**Automatic Tendency**: If you want nice tendency very fast, you could activate automatic tendency. Then the two inner tendency settings are calculated automatically. I am using this setting all the time.
+
+![Automatic Tendency](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/master/Documentation/Images/BuildingRails/automatic_tendency.png)
+
 ## Parallel Rails
 Maybe you used it already in building some switches. And maybe its complete easy for you how they work, but let me explain to you: If you create a parallel rail then this new rail is very special. It is attached to the "old" rail, and gets his all information from the "parent" rail. You just could adjust the parallel distance to it. That makes it very easy for building parallel tracks, and makes Libre TrainSim very powerful, but it also has it's special characteristics: 
 - If its "parent" rail is deleted, or even the name is changed, then the parallel rail becomes useless, because its "born" to be completely dependent to its parent rail.
