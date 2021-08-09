@@ -1,26 +1,22 @@
 ## Prequisites:
-* Powerful PC/Laptop recommended
 * Minimum Screen Size: 1920*1080
 * Mouse highly recommended
 * At least a bit experience in 3D Modeling
 * Time
-* Fun
+* Fun ;)
 
 ## Downloading and Installing:
 - We will edit a track with the tool, in which Libre TrainSim was created - The GoDot Engine. You can get it [here](https://godotengine.org/download/). Download the standart 64 bit version.
-- Download the Source Code of the newest release of Libre TrainSim [here](https://github.com/Jean28518/Libre-TrainSim/releases) 
-
-![HowToDownloadSourceCode](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/DownloadSourceCode.png)
-
+- Download the newest Editor Release: https://www.libre-trainsim.de/download/
 - After you downloaded both files, you can extract the godot archive, and simply start the engine - No Installation needed!
-- Unzip the SourceCode of Libre TrainSim to your working directory, where you want to create the track
+- Unzip the Editor.zip to your working directory, where you want to create the track
 - After you started GoDot Engine, click 'Scan', and select the unzipped folder of the Libre TrainSim Souces
-- After that you should end up like this:
+- After that you should end up like this (now the project is called Libre TrainSim Editor):
 
 ![GoDotProjectOverview](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GoDotProjectOverview.png)
 
 ## First Start:
-- To start the project, just doubleclick the project. After that you should end up like this:
+- To start the project, just doubleclick the project. After that you should end up like this (the main menu now looks a bit more modern):
 
 ![FirstStartGodot](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GoDotFirstStart.png)
 
@@ -30,19 +26,18 @@
 ![GoDotInterfaceExplanation](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GoDotOverviewEdited.png)
 
 ## Creating Track:
-- For that you have to the GoDot FileBrowser, and you have to find the following file 'WorldPattern.tscn':
+- For that you have to go to the GoDot FileBrowser, and you have to find the following file 'res://Worlds/RenameMe/RenameMe.tscn':
 
+!!! CHANGE IMAGE !!!
 ![PathToWorldPattern](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/PathToWorldPattern.png)
 
-- Rightclick it and select 'Duplicate...', and give it a name. *Example: 'U2-Nuremberg.tscn'*. **Please avoid blanks in the name!** *(Its the Name you see in the End at the Main Menu Track Selection)*
-- Rightclick the 'res://' Folder and select 'New Folder...', and give it the name 'Worlds'. **That name never shouldn't be changed**
-- Rightclick the new 'Worlds' Folder, and create another new folder which should have the **exact** name as the .tscn file, you previously created *Example: 'U2-Nuremberg'*
-- "Drag and Drop" your previously named .tscn File to the new created Folder *Example: 'Worlds/U2-Nuremberg'*
+- Rename the folder and the .tscn file same. Choose a name without spaces or very special characters. Examples: 'Hainfurt', 'U2-Nuremberg', 'Tutorials'
+- Open your new track by doubleclicking your renamed .tscn file. 
+- Make sure that the 'World' node is selected, and insert the inspector on the right side your FileName like you renamed your track.
 - You now should end up like this:
 
-![PathAfterWorldCreation](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/PathAfterWorldCreation.png)
+!!! INSERT IMAGE !!!
 
-- Now you can open your new track by doubleclicking it in the File-Manager. You will find a new World with a single rail and a forest. 
 - **Great, you did it!**
 
 ## How to move in 3D Window, and learning basic controls:
