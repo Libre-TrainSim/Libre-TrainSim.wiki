@@ -17,9 +17,9 @@ Updated for: v0.8
 ![GoDotProjectOverview](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GoDotProjectOverview.png)
 
 ## First Start:
-- To start the project, just doubleclick the project. After that you should end up like this (the main menu now looks a bit more modern):
+- To start the project, just doubleclick the project. After that you should end up like this:
 
-![FirstStartGodot](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/GoDotFirstStart.png)
+![FirstStartGodot](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/60a5c58af49d7414f146b9b68743a900bbc3d10a/Documentation/Images/first_start.png)
 
 - Just ignore the Main Menu, and don't change it ;)
 - For orientating here is a quick overview of the Interface of the Editor (Just ignore the rest, you wont need it):
@@ -29,15 +29,14 @@ Updated for: v0.8
 ## Creating Track:
 - For that you have to go to the GoDot FileBrowser, and you have to find the following file 'res://Worlds/RenameMe/RenameMe.tscn':
 
-!!! CHANGE IMAGE !!!
-![PathToWorldPattern](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/PathToWorldPattern.png)
+![PathToWorldPattern](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/60a5c58af49d7414f146b9b68743a900bbc3d10a/Documentation/Images/where_to_find_new_track.png)
 
 - Rename the folder and the .tscn file same. Choose a name without spaces or very special characters. Examples: 'Hainfurt', 'U2-Nuremberg', 'Tutorials'
 - Open your new track by doubleclicking your renamed .tscn file. 
 - Select the 'World' node and insert in the inspector on the right side your FileName like you renamed your track.
 - You now should end up like this:
 
-!!! INSERT IMAGE !!!
+![Renaming Track](https://raw.githubusercontent.com/Jean28518/Libre-TrainSim/60a5c58af49d7414f146b9b68743a900bbc3d10a/Documentation/Images/renaming.png)
 
 - **Great, you did it!**
 
