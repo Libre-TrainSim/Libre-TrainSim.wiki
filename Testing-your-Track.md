@@ -1,4 +1,4 @@
-Updated for version 0.8
+Updated for: v0.8
 
 If you built some track, you definitively want to test your track out. We will do this very fast. For more details look in the chapters how scenarios and the world is set up.
 
