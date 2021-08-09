@@ -33,7 +33,7 @@
 
 - Rename the folder and the .tscn file same. Choose a name without spaces or very special characters. Examples: 'Hainfurt', 'U2-Nuremberg', 'Tutorials'
 - Open your new track by doubleclicking your renamed .tscn file. 
-- Make sure that the 'World' node is selected, and insert the inspector on the right side your FileName like you renamed your track.
+- Select the 'World' node and insert in the inspector on the right side your FileName like you renamed your track.
 - You now should end up like this:
 
 !!! INSERT IMAGE !!!
@@ -45,10 +45,10 @@ Get familiar with the controls of Godot:
 - Look around: Right Mouse Button pressed, and moving mouse 
 - Fly aroung: WASD *(You can combine this with the right mouse button)*
 - Changing Fly Speed: Mouse While while Richt Mouse Button pressed
-- Zoom: Mouse Wheel
+- Zoom: Mouse Wheel without any other keys
 - You Select a Rail by clicking it to the green or red bulb at the ends of the rail. Try to move it around ;)
-- You can undo changes whith ctrl + z. **Please keep in mind: The Libre TrainSim tools don't support the undo function. So you could just use undo, if you moved some objects around.**
-- If you dont know where you are, you can select an object in the Scene Tree and press with mouse inside the 3D View 'f'
+- **Please keep in mind: The Libre TrainSim tools itself don't support the undo function. Be very concentrated while editing, exspecially later in the scenario editor ;)**
+- If you don't know where you are, you can select an object in the Scene Tree and press with mouse inside the 3D View 'f'
 
 
 ## Adding the Ground Image for orientating:
