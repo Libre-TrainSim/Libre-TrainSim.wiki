@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 NPC trains are configured per scenario. Make sure to read [this article](https://github.com/Jean28518/Libre-TrainSim/wiki/Scenario-Settings) before adding any NPC train.
 
 **The npc trains are defined only for driving at the track! This should not used, if the train has only to stand somewhere the whole time.**
