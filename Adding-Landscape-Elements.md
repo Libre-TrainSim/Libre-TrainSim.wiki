@@ -1,11 +1,13 @@
-Now all your rails, Train Stations, and Signals should be built. (*Of course you could change/improve these later too, but it is easier if you from now only can focus on landscape building)*
+Updated for: v0.8
+
+Now all your rails, Train Stations, and Signals should be final. (*Of course you could change/improve these later too, but it is easier if you from now only can focus on landscape building)*
 
 ## General:
 - It is highly recommended to start with the very important objects, and end with the unimportant things. Example:
     1. Rail Assets like catenary poles, tunnels, bridges, dams
     2. Train station's Decoration and buildings
     3. Very important / marked buildings, rivers, lakes.., mountains...
-    4. Near Objects at the track like noise barriers
+    4. Near Objects at the track like noise barriers, near vegetation
     5. Settlements, normal houses, roads
     6. Vegetation 
     7. The remaining things :)
@@ -20,7 +22,7 @@ Now all your rails, Train Stations, and Signals should be built. (*Of course you
 - Try to reuse Materials! Under `res://Resources/Basic/Materials/` you find many pre-configured Materials. The good aspect at them: They will be updated with newer versions, and will look nicer over the time. If you use your own materials, they won't be updated unless you will update your materials.
 
 ## Simple Objects/Mesh Instances
-**Attention:** Simple Objects/Mesh Instances cost the most performance. If you want to add more equal objects which don't have a big distance to each other, use a Forest or a Track Object instead. They are using the Graphic Card Directly (MultiMeshes , yeah!). But if you only want to place under 5 Instances, this is no problem.
+**Attention:** Simple Objects/Mesh Instances cost the most performance. If you want to add more equal objects which don't have a big distance to each other, use a Forest or a Track Object instead. They are using the Graphic Card Directly (MultiMeshes , yeah!). Try to use Track Objects as much you can, they are really powerful.
 
 All Simple Objects/Mesh Instances are saved under the node Buildings. As usually they should be direct children of the nodes `Buildings` in the Scene Tree. 
 Let's add a simple House: At first Make sure, that another Simple Object, the `Buildings` Node, or the `World` Node is selected. For that drag and drop a .obj File of the `FileSystem` Tab into the Scene: 
@@ -31,7 +33,7 @@ The building looks very crapy. Lets assign Materials to it. At first select in t
 
 ![2](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/LandscapeElements/2.png)
 
-Under `Material` you can now assign the materials. These Material Groups come defined with the .obj file *(I guess, maybe the .mtl file)*. For assigning a material, search for a material in the `FileSystem` tab. Under `res://Resources/Basic/Materials/` you will find some materials of Libre TrainSim, which are recommended to be used. If you don't find a material you need, you could create your own Material in GoDot, and save it under `/Resources/YourAuthorName`. It would be great, if you could share that material with the community, that it maybe will be put to `/Resources/Basic` later. For material creating in GoDot read more Information [here](https://docs.godotengine.org/en/stable/tutorials/3d/spatial_material.html). 
+Under `Material` you can now assign the materials. These Material Groups come defined with the .obj file *(I guess, maybe the .mtl file)*. For assigning a material, search for a material in the `FileSystem` tab. Under `res://Resources/Basic/Materials/` you will find some materials of Libre TrainSim, which are recommended to be used. If you don't find a material you need, you could create your own Material in GoDot, and save it under `/Resources/YourTrackName`. It would be great, if you could share that material with the community, that it maybe will be put to `/Resources/Basic` later. For material creating in GoDot read more Information [here](https://docs.godotengine.org/en/stable/tutorials/3d/spatial_material.html). 
 
 If you found your Material, simply drag and drop it to the Material Slot. Repeat that until you are finished.
 
@@ -97,6 +99,6 @@ Here are some example configurations:
 ![9](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/LandscapeElements/9.png)
 
 
-**Hint**: You could copy a whole Track Object Configuration to another rail, or copy/paste some single Track Object to another Rail. But for that you have to check the Positioning at a new pasted Track Object.
+**Hint**: You are able to copy one or more track objects at the same time (select multiple with `Ctrl` pressed) between other track objects. That's very powerful and saves a lot of time.
 
 ### YouTube-Video: [Click Here](https://youtu.be/b43HTepz4nM)
