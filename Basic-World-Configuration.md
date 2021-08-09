@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 You can find the Basic World Settings under the tab 'Configuration'.
 
 ![1](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/BasicWorldConfiguration/1.png)
