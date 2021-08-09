@@ -1,3 +1,4 @@
+Updated for: v0.8
 ## Prequisites:
 * Minimum Screen Size: 1920*1080
 * Mouse highly recommended
