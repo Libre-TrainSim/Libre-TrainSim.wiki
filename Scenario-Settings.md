@@ -1,3 +1,5 @@
+Updated for: v0.8
+
 In the Scenario Settings you define general thins like the time, but also the route and time table of a train.
 Here you also will define NPCs. 
 
@@ -55,5 +57,12 @@ Now its getting funny: Here you define the timetable of the train. The order of 
     - Regular Stop: The default, if the player has to hold there, wait some time, and arrive
     - Beginning Station: Just select this at the first entry, and only if the player spawns in this station. If for example the player starts at a railway siding, and have to drive to his first station, select 'Regular Stop' instead.
     - End Station: Self explaining ;) Every Scenario should have an End Station in the end of the time table.
+- **Waiting Persons**: Define how much percent of the normal people amount should wait at this station. Go for 100% at high frequented stations and lower for smaller ones.
+- **Leaving Persons**: Defines, how much percent of the in the train will leave at this station. It's a bit random. 
+- **Arrival Announce Path**: Path of a sound file. Will be played when train arrives at a station. Example: `res://Resources/Basic/Sounds/platform_endstation.ogg`
+- **Departure Announce Path**: Path of a sound file. Will be played when train leaves at a station. Example: `res://Resources/Basic/Sounds/platform_departure.ogg`
+- **Approach Announce Path**: Path of a sound file. Will be played before the train arrives at a station. Example: `res://Resources/Tutorials/Sounds/next_station_tutorialbach.ogg`
 
-Don't forget to click on 'Save Train' in the end ;)
+*(If you want recorded some station names by the speaker, just write to Jean28518)*
+
+Don't forget to click on 'Save Train' in the end.
