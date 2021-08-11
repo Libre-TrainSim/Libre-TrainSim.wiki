@@ -19,4 +19,5 @@ Written for Linux. Tested Godot version: 3.3.2
 ## AAB Export:
 - Open Up Android Studio -> Tools -> SDK Manager
     - Install SDK Platforms: Android 11.0, Android 10.0 SDK Tools: NDK, Android SDK Command-line Tools, Android SDK Platformtools, Android SDK Build-Tools
+        - If you want to install a specific version of SDK Tools, check 'Show Package Details'
 - In Godot select 'Android AAB' preset in export settings and export.
