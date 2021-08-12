@@ -5,4 +5,4 @@
 - Save the scene and close it.
 - Check in the main menu the version number ;)
 - Rename the Project in the Project Settings to: "Libre TrainSim Editor"
-- Now you can close GoDot. Rename the src folder to "LibreTrainSimEditor_v0-8" for example and zip this folder.
+- Now you can close GoDot. Rename the src folder to "Libre_TrainSim_Editor_v0-8" for example and zip this folder.
