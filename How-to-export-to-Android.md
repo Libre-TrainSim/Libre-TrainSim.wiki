@@ -20,4 +20,5 @@ Written for Linux. Tested Godot version: 3.3.2
 - Open Up Android Studio -> Tools -> SDK Manager
     - Install SDK Platforms: Android 11.0, Android 10.0 SDK Tools: NDK, Android SDK Command-line Tools, Android SDK Platformtools, Android SDK Build-Tools
         - If you want to install a specific version of SDK Tools, check 'Show Package Details'
+- Edit config.gradle file like: (https://github.com/godotengine/godot/issues/48636#issuecomment-894661464) if API version is to low
 - In Godot select 'Android AAB' preset in export settings and export.
