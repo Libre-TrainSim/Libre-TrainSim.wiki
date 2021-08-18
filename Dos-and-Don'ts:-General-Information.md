@@ -12,7 +12,7 @@ That article is very important. It describes, where to add your own data and scr
         - **Materials**: Here you can store specific materials for your track. (godot materials)
         - **Objects**: Here you can store your custom meshes as .obj files.
         - **RailTypes**: If you want to create own rail types, then here you could save them.
-        - **Signals**: If you want to create own signals, then here you cloud save them.
+        - **SignalTypes**: If you want to create own signals, then here you cloud save them.
         - **Sounds**: Here you can store all sound files, which you need for your track. For example platforms announcments...
         - **Textures**: In here you can store Images, Textures (.png recommended) which you maybe wanna use in your materials.
     - (**Basic**: In here many assets are saved which you can use in for your own track. The License of this folder is CC0 (Public Domain)).
