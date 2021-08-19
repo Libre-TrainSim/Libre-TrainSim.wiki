@@ -2,7 +2,7 @@ Updated for: v0.8
 
 So if your complete track is finished, let's export it!
 
-**Please save and unload all chunks in the 'World Configuration Tab' before exporting!**
+**Please save and unload all chunks in the 'World Configuration' Tab before exporting!**
 
 ## Exporting Track
 
