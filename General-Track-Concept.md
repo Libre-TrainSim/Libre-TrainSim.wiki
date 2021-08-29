@@ -35,3 +35,8 @@ Now we now should have a plan (.png) where to place some rails and where to plac
 
 ### Example (downscaled):
 ![Example Image](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/MapExample.png)
+
+## Heightmap Data:
+### Germany:
+- [Thuringia](https://de-de.topographic-map.com/maps/64wh/Th%C3%BCringen/)
+- [Saxony](https://www.geodaten.sachsen.de/digitale-hoehenmodelle-3994.html)
