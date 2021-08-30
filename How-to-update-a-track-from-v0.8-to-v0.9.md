@@ -6,6 +6,13 @@
     - `[ext_resource path="res://Resources/Basic/Enviroment/BasicWorldEnviroment.tres" type="Environment" id=18]`
     - In the end of file following line should be added in the end of tscn: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
 
+- In the -scenarios.cfg file:
+    - Delete Line: `[Scenarios]`
+    - rename `sData` to `scenario_data`
+    - rename `Data` to `world_config`
+    - rename `List` to `scenario_list`
+    - rename `[WorldConfig]` to `[Main]`
+
 - Copy the associated Resources Folder and Worlds folder into your Libre TrainSim Editor folder
 
 - Import the the resources with libre trainsim resources importer
