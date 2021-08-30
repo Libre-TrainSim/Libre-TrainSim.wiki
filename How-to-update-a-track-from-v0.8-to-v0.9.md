@@ -1,3 +1,5 @@
+- **BackUp your Track Files before updating**
+
 - In the .save file all .obj pathes should be changed.  E.g. `res://Resources/Basic/platform_light_1_double.obj` changed to `res://Resources/Basic/Objects/platform_light_1_double.obj`. This tool could help you: https://www.server-jean.de/LibreTrainSim/tools/mass_replacement.zip
 
 - In the .tscn file the resources following paths should be updated to (The ids could differ):
@@ -7,6 +9,7 @@
     - In the end of file following line should be added in the end of tscn: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
 
 - In the -scenarios.cfg file:
+    - Make sure if a `[Main]` section exists at the end of the file to delete this!
     - Delete Line: `[Scenarios]`
     - rename `sData` to `scenario_data`
     - rename `Data` to `world_config`
