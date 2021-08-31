@@ -15,3 +15,5 @@ Every contributor is welcome!
 ## Contribute Code:
 - You can get all active tasks here: https://github.com/Jean28518/Libre-TrainSim/projects
 - For new contributions this coding guidelines should be used: https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_styleguide.html
+---
+- useful tool for debugging .pck files: https://github.com/bruvzg/gdsdecomp
