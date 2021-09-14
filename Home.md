@@ -6,3 +6,7 @@ Welcome to the Libre-TrainSim wiki!
 - [Learn how to create your own train (Advanced)](https://github.com/Jean28518/Libre-TrainSim/wiki/Creating-Trains)
 
 - [Learn about developer routines and key concepts about Libre TrainSim](https://github.com/Jean28518/Libre-TrainSim/wiki/Developer-Documentation)
+
+## Other articles
+
+- [How to update a track from v0.8 to v0.9](https://github.com/Jean28518/Libre-TrainSim/wiki/How-to-update-a-track-from-v0.8-to-v0.9)
