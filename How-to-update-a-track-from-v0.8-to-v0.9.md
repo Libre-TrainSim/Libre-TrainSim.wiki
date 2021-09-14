@@ -30,6 +30,6 @@
 
 - Copy the associated Resources Folder and Worlds folder into your Libre TrainSim Editor folder
 
-- Import the the resources with libre trainsim resources importer
+- Import the the resources with [libre trainsim resources importer](https://github.com/Jean28518/Libre-TrainSim-Resource-Importer)
 
 - Have fun editing in Libre TrainSim Ingame Track Editor
