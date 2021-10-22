@@ -15,8 +15,12 @@
     - rename `setPassAtM` to `set_pass_at_m`
     - rename `setPassAtS` to `set_pass_at_s`
     - rename `blockSignal` to`is_block_signal`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit.tscn` to `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit_Lf7.tscn`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimit.gd` to `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimitSignal.gd`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/WarnSpeedLimit.tscn` to `res://addons/Libre_Train_Sim_Editor/Data/Modules/WarnSpeedLimit_Lf6.tscn`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/WarnSpeedLimit.gd` to `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimitWarnSignal.gd`
 
-- In the -scenarios.cfg file:
+- In the *-scenarios.cfg file:
     - Make sure if a `[Main]` section exists at the end of the file to delete this!
     - Delete Line: `[Scenarios]`
     - rename `sData` to `scenario_data`
