@@ -1,24 +1,49 @@
 - **BackUp your Track Files before updating**
 
-- In the .save file all .obj pathes should be changed.  E.g. `res://Resources/Basic/platform_light_1_double.obj` changed to `res://Resources/Basic/Objects/platform_light_1_double.obj`. This tool could help you: https://www.server-jean.de/LibreTrainSim/tools/mass_replacement.zip
-    - rename `onRailPosition` to `on_rail_position`
-    - rename `attachedRail` to `attached_rail`
+- Always check all 3 files `.tscn`, `.save` and `-scenarios.cfg` when applying changes!
+
+- This tool could help you: https://www.server-jean.de/LibreTrainSim/tools/mass_replacement.zip
+
+- Resources were moved. 
+    + rename all `res://Resources/Basic/...` to `res://Resources/...`. 
+    + rename all `res://addons/Libre_Train_Sim_Editor/Data/...` to `res://Data/...`
+
+- In the `.tscn` file, remove both Grass nodes and the grass Resource:
+```
+[ext_resource path="res://Resources/Basic/grass.obj" type="ArrayMesh" id=32]
+
+...
+
+[node name="Grass" type="Spatial" parent="."]
+
+[node name="grass" type="MeshInstance" parent="Grass"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0551109, -0.483741, -0.0448751 )
+material_override = ExtResource( 26 )
+mesh = ExtResource( 32 )
+material/0 = null
+```
+
+- Some variables were renamed
+    + rename `onRailPosition` to `on_rail_position`
+    + rename `attachedRail` to `attached_rail`
+    + rename `onRailPosition` to `on_rail_position`
+    + rename `attachedRail` to `attached_rail`
+    + rename `setPassAtH` to `set_pass_at_h`
+    + rename `setPassAtM` to `set_pass_at_m`
+    + rename `setPassAtS` to `set_pass_at_s`
+    + rename `blockSignal` to`is_block_signal`
+
 
 - In the .tscn file the resources following paths should be updated to (The ids could differ):
-    - `[ext_resource path="res://Resources/Basic/Objects/grass.obj" type="ArrayMesh" id=32]`
-    - `[ext_resource path="res://Resources/Basic/Enviroment/BasicSun.tscn" type="PackedScene" id=38]`
-    - `[ext_resource path="res://Resources/Basic/Enviroment/BasicWorldEnviroment.tres" type="Environment" id=18]`
-    - In the end of file following line should be added in the end of tscn: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
-    - rename `onRailPosition` to `on_rail_position`
-    - rename `attachedRail` to `attached_rail`
-    - rename `setPassAtH` to `set_pass_at_h`
-    - rename `setPassAtM` to `set_pass_at_m`
-    - rename `setPassAtS` to `set_pass_at_s`
-    - rename `blockSignal` to`is_block_signal`
-    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit.tscn` to `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit_Lf7.tscn`
-    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimit.gd` to `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimitSignal.gd`
-    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/WarnSpeedLimit.tscn` to `res://addons/Libre_Train_Sim_Editor/Data/Modules/WarnSpeedLimit_Lf6.tscn`
-    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/WarnSpeedLimit.gd` to `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimitWarnSignal.gd`
+    - `[ext_resource path="res://Resources/Enviroment/BasicSun.tscn" type="PackedScene" id=38]`
+    - `[ext_resource path="res://Resources/Enviroment/BasicWorldEnviroment.tres" type="Environment" id=18]`
+    - Add following line to the end of the `.tscn` file: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
+
+- Some signals were renamed:
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit.tscn` to `res://Data/Modules/SpeedLimit_Lf7.tscn`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/SpeedLimit.gd` to `res://Data/Scripts/SpeedLimitSignal.gd`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/WarnSpeedLimit.tscn` to `res://Data/Modules/WarnSpeedLimit_Lf6.tscn`
+    - rename `res://addons/Libre_Train_Sim_Editor/Data/Scripts/WarnSpeedLimit.gd` to `res://Data/Scripts/SpeedLimitWarnSignal.gd`
 
 - In the *-scenarios.cfg file:
     - Make sure if a `[Main]` section exists at the end of the file to delete this!
