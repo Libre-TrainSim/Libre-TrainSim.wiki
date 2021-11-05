@@ -35,8 +35,8 @@ material/0 = null
 
 
 - In the .tscn file the resources following paths should be updated to (The ids could differ):
-    - `[ext_resource path="res://Resources/Enviroment/BasicSun.tscn" type="PackedScene" id=38]`
-    - `[ext_resource path="res://Resources/Enviroment/BasicWorldEnviroment.tres" type="Environment" id=18]`
+    - rename `res://Resources/Basic/BasicSun.tscn` to `res://Resources/Enviroment/BasicSun.tscn`
+    - rename `res://Resources/Basic/BasicWorldEnviroment.tres` to `res://Resources/Enviroment/BasicWorldEnviroment.tres`
     - Add following line to the end of the `.tscn` file: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
 
 - Some signals were renamed:
