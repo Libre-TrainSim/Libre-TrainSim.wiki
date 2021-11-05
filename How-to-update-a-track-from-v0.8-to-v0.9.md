@@ -8,8 +8,9 @@
     + rename all `res://Resources/Basic/...` to `res://Resources/...`. 
     + rename all `res://addons/Libre_Train_Sim_Editor/Data/...` to `res://Data/...`
 
-- In the `.tscn` file, remove both Grass nodes and the grass Resource:
+- In the `.tscn` file, remove both Grass nodes and the grass Resources:
 ```
+[ext_resource path="res://Resources/Basic/Materials/Grass.tres" type="Material" id=26]
 [ext_resource path="res://Resources/Basic/grass.obj" type="ArrayMesh" id=32]
 
 ...
