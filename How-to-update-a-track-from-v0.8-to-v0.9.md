@@ -10,6 +10,7 @@
 
 - In the `.tscn` file, remove both Grass nodes and the grass Resources:
 ```
+[ext_resource path="res://Resources/Basic/Grass.material" type="Material" id=3]
 [ext_resource path="res://Resources/Basic/Materials/Grass.tres" type="Material" id=26]
 [ext_resource path="res://Resources/Basic/grass.obj" type="ArrayMesh" id=32]
 
