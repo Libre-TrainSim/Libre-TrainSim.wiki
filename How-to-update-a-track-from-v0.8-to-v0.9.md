@@ -39,7 +39,11 @@ material/0 = null
 - In the .tscn file the resources following paths should be updated to (The ids could differ):
     - rename `res://Resources/Basic/BasicSun.tscn` to `res://Resources/Enviroment/BasicSun.tscn`
     - rename `res://Resources/Basic/BasicWorldEnviroment.tres` to `res://Resources/Enviroment/BasicWorldEnviroment.tres`
-    - Add following line to the end of the `.tscn` file: `[node name="jSaveModuleScenarios" parent="." instance=ExtResource( 1 )]` The ExtResource id has to be changed to the source of JSaveModule.tscn (can be found in the first lines of the file)
+    - Remove following lines of the end of the `.tscn` file: 
+        - `[ext_resource path="res://addons/jean28518.jTools/jSaveManager/jSaveModule.tscn" type="PackedScene" id=1]`
+        - `[node name="jSaveModule" parent="." instance=ExtResource( 1 )]`
+        - `save_path = "res://Worlds/TRACKNAME/TRACKNAME.save"'`, 
+
 
 - Some signals were renamed:
     - rename `res://addons/Libre_Train_Sim_Editor/Data/Modules/SpeedLimit.tscn` to `res://Data/Modules/SpeedLimit_Lf7.tscn`
