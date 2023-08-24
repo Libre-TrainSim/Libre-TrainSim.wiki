@@ -10,7 +10,7 @@ Okay, I think, you know what type of track you want to create under Libre TrainS
 - (Hyperloop, Mono Rails, Maglev Tracks are possible too. Only at high speed the autopilot could have some problems)
 
 ### What is not technical possible with Libre TrainSim (at the moment):
-- Editing the elevation profile of the landscape is not possible at time. (If you want to make a mountainous Terrain you have to model it at your own and add it to the track. With some tricks it is very handy though. But prepare yourself to some challanges to this point)
+- Editing the elevation profile of the landscape is not possible at time. (If you want to make a mountainous Terrain you have to model it at your own and add it to the track. With some tricks it is very handy though. But prepare yourself for some challenges to this point)
 - Tracks with underground rails, which have an End and will become aboveground (Is at this time a bit messy)
 
 ## Conception of your Track:
@@ -22,21 +22,21 @@ You could make your plan in a graphical Program like Inkscape, or even on a pape
 
 ### Track with real model (get high resolution OSM Image):
 You could download Maperative [here](http://maperitive.net/), Unzip it, (on Linux and Mac install Mono before), and start 'Mapertive.exe':
-- Set to Transport Map: 'Tools' -> 'Add Web Map' -> 'Transport'
-- Clear the Web Cache under 'Tools' -> 'Clear Web Tiles Cache'
+- Set to Transport Map: 'Tools'→ 'Add Web Map' → 'Transport'
+- Clear the Web Cache under 'Tools' → 'Clear Web Tiles Cache'
 - Zoom to your area, you want to snapshot
-- Set Printing Bounds  under 'Map' -> 'Set Printing Bounds'
-- Zoom out with the mouse wheel, and adjust the blue rect to your wanted *(Because our png image could be very large at the end, dont "mess up" the rect with unused space.)*
-- For large tracks a scale of 1:64 458 is recommended (Displayed in the bottom left corner) - Just use the Mousewheel for that. Just apply a nearer zoom, if you really need it, or your track is small enough. *(Important: Memorize your applied scale, you will need it later! 
-- Now generate the PNG File under 'Tools' -> 'Export to Bitmap' *(That could take up to 30 Minutes at big maps!)*
-- In the end you can find your Image in the folder 'output' in the Maperative Directory.
+- Set Printing Bounds  under 'Map' → 'Set Printing Bounds'
+- Zoom out with the mouse wheel, and adjust the blue rect to your wanted *(Because our png image could be very large at the end, don’t "mess up" the rect with unused space.)*
+- For large tracks a scale of 1:64 458 is recommended (Displayed in the bottom left corner) - Just use the mouse wheel for that. Just apply a nearer zoom, if you really need it, or your track is small enough. *(Important: Memorize your applied scale, you will need it later! 
+- Now generate the PNG File under 'Tools' → 'Export to Bitmap' *(That could take up to 30 Minutes for big maps!)*
+- In the end, you can find your Image in the folder 'output' in the Maperative Directory.
 
-Now we now should have a plan (.png) where to place some rails and where to place houses, Trees, ...
+Now we now should have a plan (.png) where to place some rails and where to place houses, trees, ...
 
 ### Example (downscaled):
 ![Example Image](https://github.com/Jean28518/Libre-TrainSim/blob/master/Documentation/Images/MapExample.png)
 
-## Heightmap Data:
+## Height map Data:
 ### Germany:
 - [Thuringia](https://de-de.topographic-map.com/maps/64wh/Th%C3%BCringen/)
 - [Saxony](https://www.geodaten.sachsen.de/digitale-hoehenmodelle-3994.html)
