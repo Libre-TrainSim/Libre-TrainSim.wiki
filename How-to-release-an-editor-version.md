@@ -1,8 +1,8 @@
-- Clone the repository, and check, if you are using the newest GoDot Version.
-- Open up the project with GoDot. ReImporting Assets is normally here and can take some time (5 Minutes).
+- Clone the repository, and check, if you are using the newest Godot Version.
+- Open up the project with Godot. ReImporting Assets is normally here and can take some time (5 minutes).
 - Duplicate WorldPattern.tscn, make a new directory /Worlds/RenameMe, move the duplicated to this folder, and rename it to : 'RenameMe.tscn'
 - Head in to the Rename.tscn, and set the fileName variable to "RenameMe".
 - Save the scene and close it.
 - Check in the main menu the version number ;)
 - Rename the Project in the Project Settings to: "Libre TrainSim Editor"
-- Now you can close GoDot. Rename the src folder to "Libre_TrainSim_Editor_v0-8" for example and zip this folder.
+- Now you can close Godot. Rename the src folder to "Libre_TrainSim_Editor_v0-8" for example and zip this folder.
