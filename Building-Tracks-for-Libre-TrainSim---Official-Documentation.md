@@ -1,4 +1,4 @@
-At the following sites it is described, how tracks are builded in Libre TrainSim. **It's highly recommended to read every article and to stick to the order of the articles**
+At the following sites it is described, how tracks are built in Libre TrainSim. **It's highly recommended to read every article and to stick to the order of the articles**
 
 # Content:
 1. [General Track Concept](https://github.com/Libre-TrainSim/Libre-TrainSim/wiki/General-Track-Concept)
